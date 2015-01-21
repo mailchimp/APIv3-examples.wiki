@@ -5,7 +5,7 @@
 ####Nouns rather than verbs
 REST APIs are based on representations of resources and they ought to share a well-defined, uniform interface. As a result, we try limit the appearance of verbs in our API to the HTTP Methods of the request. URLs and URIs within the API shouldn't generally have verbs in them because verbs, generally, can't be resources.
 
-In MailChimp API v3.0, the endpoints are URIs for representations of certain resources. For example, you can find a collection of lists by requesting /lists/ and individual lists are accessed at /lists/{list_id}.
+In MailChimp API v3.0, the endpoints are URIs for representations of certain resources. For example, you can find a collection of lists by requesting /lists/ and individual lists are accessed at `/lists/{list_id}`.
 
 ####Effective use of HHTP methods and response codes
 With a few variations (described below), the API handles HTTP methods in the standard way and returns appropriate and well-known status codes. GET requests can be considered safe (they will never change the resource representation), while PUT and DELETE are [idempotent](http://restcookbook.com/HTTP%20Methods/idempotency/). POST is neither safe nor idempotent.
