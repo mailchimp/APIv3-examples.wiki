@@ -1,10 +1,10 @@
 ##Introduction
 
-Version 3.0 of the MailChimp API is a departure from previous iterations, and as such, was constructed wholly from scratch.  MailChimp API v3.0 adheres mostly to [REST standards](https://github.com/mailchimp/APIv3-examples/wiki/2.-What-is-REST) with a few exceptions (which will be discussed later).  The generic format for API v3.0 endpoints is:
+Version 3.0 of the MailChimp API is a departure from previous iterations, and as such, was constructed wholly from scratch.  MailChimp API v3.0 adheres mostly to [[REST standards|What is REST?]] with a few exceptions (which will be discussed later).  The generic format for API v3.0 endpoints is:
 
 `https://<dc>.api.mailchimp.com/3.0/`
 
-The `<dc>` portion of the URL corresponds to the datacenter for the account (see: [Authentication](https://github.com/mailchimp/APIv3-examples/wiki/3.-Authentication)).
+The `<dc>` portion of the URL corresponds to the datacenter for the account (see: [[Authentication]].
 
 ##Resources
 The root directory contains a mapping of all available API v3.0 resources and their associated subresources.  Each resource is typically broken down into a `resource/<id>` format, with subresources following suit.  For instance, if you were looking for information about lists, you'd generally make a request to `https://<dc>.api.mailchimp.com/3.0/lists`, which would return a collection of the 10 most recent lists created in the account.
@@ -27,7 +27,7 @@ MailChimp API v3.0 supports the following HTTP verbs:
 
 **DELETE** -- Used for deleting resources.
 
-Not all endpoints will support all HTTP methods.  For example, reports cannot be modified and, as such, only `GET` requests are supported for those endpoints.  Each endpoint's JSON schema will dictate which HTTP methods are available in the [LINK header](https://github.com/mailchimp/APIv3-examples/wiki/2.-What-is-REST%3F#self-describing).
+Not all endpoints will support all HTTP methods.  For example, reports cannot be modified and, as such, only `GET` requests are supported for those endpoints.  Each endpoint's JSON schema will dictate which HTTP methods are available in the [[LINK header|What is REST?#self-describing-representations-of-resources]].
 
 Typically, collections allow new instances to be created with a `POST` request, while individual instances can be modified or deleted with a `PATCH` or `DELETE` request, respectively.
 
