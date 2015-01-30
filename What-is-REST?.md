@@ -7,8 +7,10 @@ REST APIs are based on representations of resources and they ought to share a we
 
 In MailChimp API v3.0, the endpoints are URIs for representations of certain resources. For example, you can find a collection of lists by requesting /lists/ and individual lists are accessed at `/lists/{list_id}`.
 
-####Effective use of HHTP methods and response codes
+####Effective use of HTTP methods and response codes
 With a few variations (described below), the API handles HTTP methods in the standard way and returns appropriate and well-known status codes. GET requests can be considered safe (they will never change the resource representation), while PATCH and DELETE are [idempotent](http://restcookbook.com/HTTP%20Methods/idempotency/). POST is neither safe nor idempotent.
+
+If your Firewall rules don't support the more exotic HTTP methods (like PATCH or DELETE), we also support the [X-HTTP-Method-Override Header](https://developers.google.com/gdata/docs/2.0/basics?csw=1#UpdatingEntry). To use that, pass the method you want to use in that header and make your call over POST. Attempting to mix any other actual method with an override will result in an error.
 
 ####Self-describing representations of resources
 We use [JSON Schema](http://json-schema.org/) to describe each representation, and every response contains a [LINK header](http://json-schema.org/latest/json-schema-core.html#anchor35) pointing to the schema document that describes it. Furthermore, the schemas contain validation and type information to facilitate error-checking your own requests and automatically generating wrapper libraries and documentation.
