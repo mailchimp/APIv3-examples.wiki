@@ -1,3 +1,5 @@
+Below is a list of the resources that have been completed and the HTTP Verbs (See, [[What is REST?]]) that they support. More resources are coming over the course of the beta -- version 3.0 will contain all of the features of v2.0 and then some. 
+
 ## Lists
 - /lists/ -- `GET`, `POST`
 - /lists/{id} -- `GET`, `PATCH`, `DELETE`
