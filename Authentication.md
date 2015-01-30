@@ -6,3 +6,6 @@ In previous versions of the MailChimp API, authentication could be passed as a q
 `Authorization: apikey YOUR-API-KEY`
 
 Individual user authentication is still datacenter-based, so each API endpoint accessed will need to use the URL specific to your datacenter.  For example, if the last part of your API key is `us6`, all API endpoints for your account will reside at `https://us6.api.mailchimp.com/3.0/`.
+
+###What about testing in the browser?
+Some developers feel most comfortable exploring an API by browser. Because of that, we do allow you to pass your API Key in the querystring as an `apikey` parameter. This only works for GET requests, however, and we don't recommend this method for your production systems. 
