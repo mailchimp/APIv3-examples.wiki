@@ -12,6 +12,7 @@ If you have any questions, comments, suggestions, or criticisms, please reach ou
 1. [[Authentication]]
 1. [[Errors]]
 1. [[Partial Responses]]
+1. [[What's New]]
 1. [[Resources]]
     - [[Lists|Resources#lists]]
     - [[Conversations|Resources#conversations]]
