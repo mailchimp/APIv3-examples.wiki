@@ -7,3 +7,7 @@ At present, our Akamai configs are not yet accepting these verbs. For the time-b
 ###JSON Schema not currently valid
 
 Our usage of JSON Schema is not yet 100% to spec. We do plan to be compliant before launch.
+
+###Some errors retrieving list members on US3 and US7
+
+We're missing some API-specific data on some accounts on those shards and we're working to backfill those. 
