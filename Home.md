@@ -1,4 +1,4 @@
-### Welcome to the MailChimp API v3.0 Private Beta
+### Welcome to the MailChimp API v3.0 Beta
 
 Thank you for taking the time to learn more about the newest version of our API. We've redesigned the API from the ground up with simplicity and consistency in mind. That said, the API is under active development and we ask that you do not deploy production code that uses this API just yet.
 
