@@ -4,7 +4,7 @@ Version 3.0 of the MailChimp API is a departure from previous iterations, and as
 
 `https://<dc>.api.mailchimp.com/3.0/`
 
-The `<dc>` portion of the URL corresponds to the datacenter for the account (see: [[Authentication]].
+The `<dc>` portion of the URL corresponds to the datacenter for the account (see: [[Authentication]]).
 
 ##Resources
 The root directory contains a mapping of all available API v3.0 resources and their associated subresources.  Each resource is typically broken down into a `resource/<id>` format, with subresources following suit.  For instance, if you were looking for information about lists, you'd generally make a request to `https://<dc>.api.mailchimp.com/3.0/lists`, which would return a collection of the 10 most recent lists created in the account.
