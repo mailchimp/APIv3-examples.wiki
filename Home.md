@@ -19,4 +19,5 @@ If you have any questions, comments, suggestions, or criticisms, please reach ou
     - [[Reports|Resources#reports]]
     - [[Campaigns|Resources#campaigns]]
     - [[Templates|Resources#templates]]
+1. [[Playground]]
 1. [[Known Bugs]]
