@@ -12,6 +12,8 @@ With a few variations (described below), the API handles HTTP methods in the sta
 
 If your Firewall rules don't support the more exotic HTTP methods (like PATCH or DELETE), we also support the [X-HTTP-Method-Override Header](https://developers.google.com/gdata/docs/2.0/basics?csw=1#UpdatingEntry). To use that, pass the method you want to use in that header and make your call over POST. Attempting to mix any other actual method with an override will result in an error.
 
+One place where our adherence to standard response codes might trip you up: if you receive a [204 No Content](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html), there will be no body content to parse. This is most likely to happen with DELETE requests. 
+
 ####Self-describing representations of resources
 We use [JSON Schema](http://json-schema.org/) to describe each representation, and every response contains a [LINK header](http://json-schema.org/latest/json-schema-core.html#anchor35) pointing to the schema document that describes it. Furthermore, the schemas contain validation and type information to facilitate error-checking your own requests and automatically generating wrapper libraries and documentation.
 
