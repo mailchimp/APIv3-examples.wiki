@@ -1,6 +1,6 @@
 The MailChimp API Playground is a way to explore v3.0 of the API without writing a line of code or reading a word of documentation. The playground is a client for the API that allows you to see, with your own data, what resources are available and what data the responses to those calls have in them. You find the playground at:
 
-`https://<dc>.api.mailchimp.com/3.0/`
+`https://<dc>.api.mailchimp.com/playground`
 
 The `<dc>` portion of the URL corresponds to the datacenter for the account (see: [[Authentication]]).
 
