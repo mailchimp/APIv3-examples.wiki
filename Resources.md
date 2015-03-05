@@ -14,13 +14,13 @@ Below is a list of the resources that have been completed and the HTTP Verbs (Se
     - /lists/{list_id}/interest-groupings/{grouping_id}/groups/ -- `GET`, `POST`
     - /lists/{list_id}/interest-groupings/{grouping_id}/groups/{id} -- `GET`, `PATCH`, `DELETE`
     - /lists/{list_id}/members/ -- `GET`, `POST`
-    - /lists/{list_id}/members/{id} -- `GET`, `PATCH`, `DELETE`
-        - /lists/{list_id}/members/{email_id}/activity -- `GET`
-        - /lists/{list_id}/members/{email_id}/ecomm -- `GET`
-        - /lists/{list_id}/members/{email_id}/ecomm/{id} -- `GET`
-        - /lists/{list_id}/members/{email_id}/goals -- `GET`
-        - /lists/{list_id}/members/{email_id}/notes -- `GET`, `POST`
-        - /lists/{list_id}/members/{email_id}/notes/{id} -- `GET`, `PATCH`, `DELETE`
+    - /lists/{list_id}/members/{email_hash} -- `GET`, `PATCH`, `DELETE`
+        - /lists/{list_id}/members/{email_hash}/activity -- `GET`
+        - /lists/{list_id}/members/{email_hash}/ecomm -- `GET`
+        - /lists/{list_id}/members/{email_hash}/ecomm/{id} -- `GET`
+        - /lists/{list_id}/members/{email_hash}/goals -- `GET`
+        - /lists/{list_id}/members/{email_hash}/notes -- `GET`, `POST`
+        - /lists/{list_id}/members/{email_hash}/notes/{id} -- `GET`, `PATCH`, `DELETE`
     - /lists/{list_id}/merge-vars/ -- `GET`, `POST`
     - /lists/{list_id}/merge-vars/{id} -- `GET`, `PATCH`, `DELETE`
     - /lists/{list_id}/segments/ -- `GET`, `POST`
@@ -42,7 +42,7 @@ Below is a list of the resources that have been completed and the HTTP Verbs (Se
     - /reports/{campaign_id}/click-details/ -- `GET`
     - /reports/{campaign_id}/click-details/{id} -- `GET`
         - /reports/{campaign_id}/click-details/{url_id}/members/ -- `GET`
-        - /reports/{campaign_id}/click-details/{url_id}/members/{id} -- `GET`
+        - /reports/{campaign_id}/click-details/{url_id}/members/{hash} -- `GET`
     - /reports/{campaign_id}/locations/ -- `GET`
     - /reports/{campaign_id}/sent-to/ -- `GET`
     - /reports/{campaign_id}/sent-to/{id} -- `GET`
