@@ -1,6 +1,8 @@
 ##What is REST?
 "REST" stands for [Representational State Transfer](http://en.wikipedia.org/wiki/Representational_state_transfer). It's an architectural style distilled from the architecture of the World Wide Web by Roy Fielding in 2000. The true, academic definition comprises [six constraints](http://whatisrest.com/rest_constraints/index), and there are effectively [zero APIs that are fully and truly RESTful](http://www.intridea.com/blog/2010/4/29/rest-isnt-what-you-think-it-is). Like many other APIs, version 3.0 of the MailChimp API is not fully RESTful, but we have tried to follow the most valuable practices from both the official definition and the commonly (mis)understood definition of the style.
 
+In short, API v3.0 is made up of resources (like subscribers or campaigns) and you can perform a uniform set of operations (create, read, update, or delete) using standard HTTP verbs (POST, GET, PATCH, and DELETE). The API is fully discoverable because of hypermedia links found in each response and each representation describes itself fully with JSON Schema.
+
 ###Features of v3.0 that contribute to its RESTfulness
 ####Nouns rather than verbs
 REST APIs are based on representations of resources and they ought to share a well-defined, uniform interface. As a result, we try to limit the appearance of verbs in our API to the HTTP Methods of the request. As a general rule, URLs and URIs within the API shouldn't contain verbs, as they typically cannot be resources.
